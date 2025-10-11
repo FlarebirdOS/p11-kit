@@ -1,7 +1,10 @@
-pkgname=( p11-kit libp11-kit)
+pkgname=(
+    p11-kit
+    libp11-kit
+)
 pkgbase=p11-kit
-pkgver=0.25.5
-pkgrel=1
+pkgver=0.25.10
+pkgrel=2
 pkgdesc="Loads and enumerates PKCS#11 modules"
 arch=('x86_64')
 url="https://p11-glue.freedesktop.org"
@@ -19,7 +22,7 @@ makedepends=(
     'systemd'
 )
 source=(https://github.com/p11-glue/p11-kit/releases/download/${pkgver}/${pkgbase}-${pkgver}.tar.xz)
-sha256sums=(04d0a86450cdb1be018f26af6699857171a188ac6d5b8c90786a60854e1198e5)
+sha256sums=(a62a137a966fb3a9bbfa670b4422161e369ddea216be51425e3be0ab2096e408)
 
 prepare() {
     cd ${pkgbase}-${pkgver}
